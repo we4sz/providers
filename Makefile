@@ -9,6 +9,7 @@ IMAGE_BUILD_COMMAND ?=
 .PHONY: test all-images provider-dirs
 
 test:
+	cd generic-oidc-auth-provider && go test ./... && cd ..
 	cd github-auth-provider && go test ./... && cd ..
 	cd google-auth-provider && go test ./... && cd ..
 
